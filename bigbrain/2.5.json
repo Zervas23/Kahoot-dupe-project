@@ -1,0 +1,127 @@
+{
+  "name": "Sample BigBrain Quiz",
+  "thumbnail": null,
+  "questions": [
+    {
+      "text": "What is the capital of France?",
+      "timeLimit": 20,
+      "duration": 20,
+      "type": "single",
+      "answers": [
+        {
+          "text": "London",
+          "isCorrect": false
+        },
+        {
+          "text": "Berlin",
+          "isCorrect": false
+        },
+        {
+          "text": "Paris",
+          "isCorrect": true
+        },
+        {
+          "text": "Madrid",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which of the following are JavaScript frameworks?",
+      "timeLimit": 30,
+      "duration": 30,
+      "type": "multiple",
+      "answers": [
+        {
+          "text": "React",
+          "isCorrect": true
+        },
+        {
+          "text": "Vue",
+          "isCorrect": true
+        },
+        {
+          "text": "Python",
+          "isCorrect": false
+        },
+        {
+          "text": "Angular",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "What is 2 + 2?",
+      "timeLimit": 10,
+      "duration": 10,
+      "type": "single",
+      "answers": [
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which of the following are mammals?",
+      "timeLimit": 25,
+      "duration": 25,
+      "type": "multiple",
+      "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+      "answers": [
+        {
+          "text": "Bat",
+          "isCorrect": true
+        },
+        {
+          "text": "Whale",
+          "isCorrect": true
+        },
+        {
+          "text": "Lizard",
+          "isCorrect": false
+        },
+        {
+          "text": "Dog",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who painted the Mona Lisa?",
+      "timeLimit": 15,
+      "duration": 15,
+      "type": "single",
+      "answers": [
+        {
+          "text": "Vincent van Gogh",
+          "isCorrect": false
+        },
+        {
+          "text": "Leonardo da Vinci",
+          "isCorrect": true
+        },
+        {
+          "text": "Pablo Picasso",
+          "isCorrect": false
+        },
+        {
+          "text": "Michelangelo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+} 

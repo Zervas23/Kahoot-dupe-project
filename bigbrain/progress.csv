@@ -1,0 +1,20 @@
+section,completed
+2.1.1,yes
+2.1.2,yes
+2.1.3,yes
+2.2.1,yes (including the pairs only tasks)
+2.2.2,yes (including pairs only tasks)
+2.2.3,yes
+2.3.1,yes
+2.3.2,yes
+2.3.3,yes (submit answer doesnt work hence the results arent populated, ive created a demo(that is in the top right of the dashboard page) that allows you to check how results appear for admins)
+2.4.1,yes
+2.4.2,yes (doesnt progress to next question without a refresh, will have to refresh the page to observer timer countdown and the correct answer appearing after the question timer runs out)
+2.4.3,NO (doesnt mention 2.4.3 in the spec)
+2.5.1,yes (since submit answer doesnt work, ive proved that my implementation of game session results works, another demo will appear in the lobby screen for players and this will populate the results section to see that the page infact works, 
+a little hint, when you click demo on the players screen you will need to click it again to use the url/session code feature)
+2.5.2,partially (tried to implement, but since submit answer doesnt work, i had no time to prove this works)
+2.6.1, yes 
+2.6.2, yes (json file is provided)
+
+FE_DEPLOYED_URL= z5312899-bigbrain-deploy-4lus.vercel.app
